@@ -1,0 +1,91 @@
+@media (max-width: 1024px){
+  .product-detail-grid{grid-template-columns:1fr;gap:30px}
+  .catalog-layout{grid-template-columns:1fr}
+  .filters{position:static}
+  .cart-layout{grid-template-columns:1fr}
+  .cart-summary,.checkout-summary{position:static}
+  .checkout-layout{grid-template-columns:1fr}
+  .cuenta-layout{grid-template-columns:1fr}
+  .account-layout{grid-template-columns:300px minmax(0,1fr)}
+  .account-stats{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .contacto-layout{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width: 860px){
+  .main-nav{position:fixed;top:60px;left:0;right:0;background:#fff;flex-direction:column;gap:0;padding:10px 22px 20px;border-bottom:1px solid var(--border);transform:translateY(-140%);transition:transform .3s ease;box-shadow:0 10px 30px rgba(0,0,0,.08)}
+  .main-nav.open{transform:translateY(0)}
+  .main-nav a{padding:12px 0;border-bottom:1px solid rgba(0,0,0,.05);font-size:15px}
+  .hamburger{display:flex}
+  .search-form input{width:120px}
+  .search-form input:focus{width:150px}
+}
+@media (max-width: 640px){
+  .container{padding:0 16px}
+  .account-page{padding:28px 0 40px}
+  .account-heading{align-items:flex-start;flex-direction:column;margin-bottom:18px}
+  .account-heading h1{font-size:30px}
+  .account-logout{height:40px}
+  .account-stats{grid-template-columns:1fr;gap:10px}
+  .account-stat{min-height:86px;padding:15px 16px}
+  .account-layout{grid-template-columns:1fr;gap:12px}
+  .account-profile-card{padding:18px}
+  .account-orders-card{min-height:320px}
+  .account-orders-head{padding:16px}
+  .account-table-wrap{padding:6px 16px 16px;overflow-x:auto}
+  .account-table{min-width:520px}
+  .hero{padding:40px 0 20px}
+  .section{padding:40px 0}
+  .products-grid{grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:14px}
+  .product-card-body{padding:12px}
+  .product-name{font-size:14px}
+  .product-actions{flex-direction:column}
+  .categories-grid{grid-template-columns:1fr 1fr;gap:14px}
+  .category-card{padding:14px}
+  .cart-item{grid-template-columns:60px 1fr;grid-template-areas:"img info" "qty qty" "sub rem";gap:10px}
+  .cart-item-img{width:60px;height:60px;grid-area:img}
+  .cart-item-info{grid-area:info}
+  .cart-item-qty{grid-area:qty;width:fit-content}
+  .cart-item-subtotal{grid-area:sub;text-align:left}
+  .cart-item-remove{grid-area:rem}
+  .form-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .search-form{display:none}
+  .product-actions-lg{flex-direction:column}
+  .product-actions-lg .btn{width:100%}
+  .header-top{height:56px}
+  .main-nav{top:56px}
+  .login-page{align-items:flex-start;padding:30px 20px}
+  .login-card{padding:34px 24px 30px;border-radius:24px}
+  .login-brand{height:50px;margin-bottom:6px}
+  .login-brand-mark{font-size:34px;letter-spacing:2px}
+  .login-card h1{font-size:26px;margin-bottom:26px}
+  .login-field{margin-bottom:18px}
+  .login-field label{font-size:16px}
+  .login-field input{height:54px;border-radius:13px;font-size:16px}
+  .login-submit{height:54px;border-radius:13px;font-size:16px}
+  .login-register{font-size:15px}
+  .login-back{font-size:16px}
+}
+@media (max-width: 1024px){
+  .cart-page .cart-layout-premium{grid-template-columns:1fr}
+  .cart-page .cart-summary-premium{position:static}
+}
+@media (max-width: 640px){
+  .cart-page{padding-bottom:32px}
+  .cart-page-topbar{min-height:58px;padding:10px 16px}
+  .cart-brand{font-size:19px}
+  .cart-intro{align-items:flex-start;flex-direction:column;padding-top:28px;padding-bottom:20px}
+  .cart-intro h1{font-size:32px}
+  .cart-continue-link{padding-top:0}
+  .cart-page .cart-items-panel{padding:0 16px}
+  .cart-page .cart-items-heading{padding:17px 0}
+  .cart-page .cart-item{grid-template-columns:64px minmax(0,1fr) 34px;grid-template-areas:"img info rem" "qty qty sub";gap:12px;padding:17px 0}
+  .cart-page .cart-item-img{width:64px;height:64px;grid-area:img}
+  .cart-page .cart-item-info{grid-area:info}
+  .cart-page .cart-item-info h3{font-size:14px}
+  .cart-page .cart-item-qty{grid-area:qty}
+  .cart-page .cart-item-subtotal{grid-area:sub;text-align:right}
+  .cart-page .cart-item-remove{grid-area:rem;justify-self:end}
+  .cart-page .cart-summary-premium{padding:21px}
+  .cart-page .cart-empty-state{padding:48px 20px}
+}
